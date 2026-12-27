@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Daniel Botting, a front-end developer and UI/UX designer based in Ontario, Canada.
+I'm Daniel, a front-end developer and UI/UX designer based in Ontario, Canada.
 
 I mostly focus on building responsive, design-driven web experiences from scratch — semantic HTML5, modular CSS3, and Vanilla JavaScript.
 
