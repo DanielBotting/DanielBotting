@@ -19,7 +19,6 @@ This is a fresh profile where I'll be uploading projects, UI experiments, and th
 * 🚀 Always starting ahead of schedule — knocked out my first 2027 web project before New Year's
 * 🎌 Into anime — Umamusume Cinderella Grey is a favorite of mine
 * 🧩 I like building clean, tactile interfaces with subtle details and zero unnecessary bloat
-* 🇨🇦 Designing and coding out of Ontario
 
 
 <!--
