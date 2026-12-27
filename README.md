@@ -8,7 +8,7 @@ I also use Figma for wireframing and UI design before bringing layouts into code
 
 Recently, I've been researching fullstack development and application development.
 
-This is a fresh profile where I'll be uploading projects, UI experiments, and things I'm currently working on. Everything here is hand-coded from the ground up with no copy/paste templates.
+<!-- This is a fresh profile where I'll be uploading projects, UI experiments, and things I'm currently working on. Everything here is hand-coded from the ground up with no copy/paste templates. -->
 
 ## Tools & Tech
 
