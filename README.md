@@ -2,7 +2,7 @@
 
 A front-end developer and UI/UX designer based in Ontario, Canada.
 
-I mostly focus on building responsive, design-driven web experiences from scratch — semantic HTML5, modular CSS3, and Vanilla JavaScript.
+I mostly focus on building responsive, design-driven web experiences from scratch utilizing <br/> semantic HTML5, modular CSS3, and Vanilla JavaScript.
 
 I also use Figma for wireframing and UI design before bringing layouts into code.
 
